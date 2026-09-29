@@ -1,12 +1,15 @@
 import Yoga from '../../public/images/Yoga.jpg';
 import DSA from '../../public/images/DSA.png';
-import TrainerGesucht from '../../public/images/trainer-gesucht.jpg';
 import Pfalzmeister from '../../public/images/pfalzmeister.png';
 import Turnen from '../../public/images/Gerätturnen.png';
 import Volleyball from '../../public/images/Volleyball.jpg';
 import VolleyballTVL from '../../public/images/Volleyball-TVL.jpg';
-import HeimatLieben from '../../public/images/HeimatLieben2026.jpg';
 import Kerwe from '../../public/images/Kerweplakat.jpg';
+import GemeinsamAnpacken from '../../public/images/Gemeinsam-anpacken.jpg';
+import HelferGesucht from '../../public/images/Helfer-gesucht.jpg';
+import Putzaktion from '../../public/images/Putzaktion-Geraeteraum.jpg';
+import PfalzCupSpiegel from '../../public/images/Pfalz-Cup-Medaillenspiegel.jpg';
+import GeraetturnenPfalzCup from '../../public/images/Geraetturnen-Pfalz-Cup.jpg';
 import CardVertical from '../components/CardVertical';
 import Image from 'next/image';
 
@@ -15,6 +18,26 @@ export default function Home() {
 		<div className='prose mx-auto'>
 			<h1 className='text-center mb-8'>Neuigkeiten</h1>
 			<div className='flex flex-col items-center justify-center gap-8'>
+				<CardVertical
+					title='Gemeinsam anpacken!'
+					text={
+						<>
+							<p>Unser Außengelände soll fit für den Winter werden!</p>
+							<p className='font-bold'>10. Oktober · 8:00–12:00 Uhr</p>
+							<p>
+								Wir möchten das Außengelände des TVL vor dem Winter noch einmal gemeinsam
+								herrichten. Auf dem Plan stehen Hecken schneiden, Rasenkanten säubern, Unkraut
+								entfernen, aufräumen und verschönern.
+							</p>
+							<p>
+								Wer Gartengeräte mitbringen kann, darf diese gerne mitbringen. Für Essen und
+								Getränke ist gesorgt.
+							</p>
+						</>
+					}
+					image={GemeinsamAnpacken}
+				/>
+
 				{/* Lemberger Kerweparty */}
 				<CardVertical
 					title='Lemberger Kerweparty'
@@ -33,14 +56,94 @@ export default function Home() {
 					linkText='Zur Kerwe-Homepage'
 				/>
 
-				{/* Heimat Lieben */}
 				<CardVertical
-					title='Heimat lieben geht wieder los!'
-					text={<p>Unterstütze unseren Verein bei der Aktion &quot;Heimat lieben&quot;!</p>}
-					image={HeimatLieben}
-					link='https://www.heimat-lieben.de/'
-					linkText='Zur Aktion'
+					title='Helfer*in gesucht'
+					text={
+						<>
+							<p>Gerne auch Eltern, Freunde, Geschwister – es sind keine Vorkenntnisse nötig.</p>
+							<ul>
+								<li>Kinderturnen</li>
+								<li>Kinder-Leichtathletik</li>
+								<li>Geräteturnen weiblich</li>
+								<li>etc.</li>
+							</ul>
+							<p className='font-bold'>Bei Interesse: 0176 40049590</p>
+						</>
+					}
+					image={HelferGesucht}
 				/>
+
+				<CardVertical
+					title='Putzaktion Geräteraum'
+					text={
+						<>
+							<p>
+								Unser Geräteraum braucht eine gründliche Reinigung und Ordnung. Deshalb möchten
+								wir gemeinsam aufräumen, ausmisten und alles wieder auf Vordermann bringen.
+							</p>
+							<p>
+								<span className='font-bold'>Freitag, 6. November ab 19:30 Uhr</span> räumen wir
+								den Geräteraum aus, weiter geht es am{' '}
+								<span className='font-bold'>Samstag, 7. November um 14 Uhr</span>.
+							</p>
+							<p>
+								Neben dem Putzen soll das gemeinsame Miteinander nicht zu kurz kommen – wir
+								möchten den Nachmittag in geselliger Runde verbringen und Pizza bestellen.
+							</p>
+							<p>Bitte gebt die Info auch an eure Gruppen bzw. Mitglieder weiter.</p>
+						</>
+					}
+					image={Putzaktion}
+				/>
+
+				<CardVertical
+					title='Pfalz-Cup und Landesbestenkämpfe'
+					text={
+						<p>
+							Sechs Mannschaften, vier dritte Plätze sowie ein vierter und ein fünfter Platz –
+							das Trainerteam ist stolz auf alle Turnerinnen!
+						</p>
+					}
+					image={PfalzCupSpiegel}
+				/>
+
+				<div className='card bg-base-100 shadow-xl p-8'>
+					<h2 className='text-center'>Turnriegen erfolgreich beim Pfalz-Cup</h2>
+					<p>
+						Zwanzig junge Gerätturnerinnen und das Trainerteam Petra McPherson, Lena Dausmann,
+						Anna-Lena Resch und Jürgen Birner vertraten erfolgreich den Turnverein bei den
+						Landesbestenkämpfen 2026 und dem Pfalz-Cup des Pfälzischen Turnerbundes am 20.
+						September in der Zweibrücker Westpfalzhalle.
+					</p>
+					<p>
+						Die beiden TVL-Riegen der Jahrgänge 2018/19 erturnten den vierten und fünften Platz.
+						Die beiden Teams im Jahrgang 2014 und jünger belegten jeweils den dritten Platz. Dies
+						gelang auch den Gerätturnerinnen im jahrgangsoffenen Bereich:
+					</p>
+					<p className='font-bold mb-1'>
+						Landesbestenkämpfe Pflicht-Vierkampf (jahrgangsoffen)
+					</p>
+					<ol>
+						<li>SG Hatzenbühl-Edenkoben – 180,700 Punkte</li>
+						<li>TV Dürkheim 1860 – 174,700 Punkte</li>
+						<li>TV 1891 Lemberg – 167,550 Punkte</li>
+					</ol>
+					<p className='font-bold mb-1'>Pfalz-Cup Pflicht-Vierkampf (jahrgangsoffen)</p>
+					<ol>
+						<li>VT Zweibrücken 1861/97 – 200,000 Punkte</li>
+						<li>TSG Haßloch e.V. – 197,550 Punkte</li>
+						<li>TV 1891 Lemberg – 191,700 Punkte</li>
+					</ol>
+					<p>
+						Als Kampfrichterinnen waren Svenja Neef und Anna-Lena Resch für den Turnverein im
+						Einsatz.
+					</p>
+					<Image
+						src={GeraetturnenPfalzCup}
+						alt='Gerätturnerinnen des TV Lemberg beim Pfalz-Cup'
+						className='rounded-md'
+					/>
+				</div>
 
 				{/* Volleyball */}
 				<div className='card bg-base-100 shadow-xl p-8'>
@@ -187,21 +290,6 @@ export default function Home() {
 					}
 					image={TVLTour}
 				/> */}
-				<CardVertical
-					title='Übungsleiter/in gesucht'
-					text={
-						<div>
-							<ul>
-								<li>Kinderturnen</li>
-								<li>Kinder-Leichtathletik</li>
-								<li>Geräteturnen weiblich</li>
-								<li>etc</li>
-							</ul>
-							<p>Bei Interesse unter 0176 400 49 590 melden!</p>
-						</div>
-					}
-					image={TrainerGesucht}
-				/>
 				<CardVertical
 					title='Yoga für Schwangere'
 					text={
