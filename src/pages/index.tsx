@@ -10,6 +10,7 @@ import HelferGesucht from '../../public/images/Helfer-gesucht.jpg';
 import Putzaktion from '../../public/images/Putzaktion-Geraeteraum.jpg';
 import PfalzCupSpiegel from '../../public/images/Pfalz-Cup-Medaillenspiegel.jpg';
 import GeraetturnenPfalzCup from '../../public/images/Geraetturnen-Pfalz-Cup.jpg';
+import SandraSchneider from '../../public/images/Sandra-Schneider.jpg';
 import CardVertical from '../components/CardVertical';
 import Image from 'next/image';
 
@@ -37,6 +38,34 @@ export default function Home() {
 					}
 					image={GemeinsamAnpacken}
 				/>
+
+				<div className='card bg-base-100 shadow-xl p-8'>
+					<h2 className='text-center'>Sandra Schneider zweifache Deutsche Meisterin</h2>
+					<p>
+						Sandra Schneider ist Deutsche Meisterin in den LSW-Spezialsport-Disziplinen
+						Schleuderballwerfen und Steinstoß-Dreikampf.
+					</p>
+					<p>
+						Bei den internationalen Deutschen Meisterschaften am 27. September 2026 in Heuchelheim
+						war die 37-jährige Leichtathletin erstmals am Start und gewann den Steinstoß-Dreikampf
+						der Altersklasse W35 mit einer Gesamtweite von 22,11 Meter vor Sarah Hahn (TSV
+						Iggelheim), die 18,66 Meter erzielte. Der Wettkampf umfasste drei Würfe mit drei
+						verschieden schweren Gewichten (3&nbsp;kg – 5&nbsp;kg – 7,5&nbsp;kg). Die
+						Dreikampfwertung erfolgte durch Addition der besten Versuche pro Gerätegewicht.
+					</p>
+					<p>
+						Zwei Stunden später beim Schleuderballwerfen siegte abermals Sandra Schneider (TV
+						Lemberg) mit einem Wurf von 38 Meter im letzten Versuch, wobei alle vorherigen fünf
+						Würfe immer deutlich über 34 Meter lagen und ebenfalls für den Sieg gereicht hätten.
+						Die deutsche W35-Vizemeisterin Sarah Hahn (TSV Iggelheim) schleuderte den 1&nbsp;kg-Ball
+						auf 31,41 Meter.
+					</p>
+					<Image
+						src={SandraSchneider}
+						alt='Sandra Schneider mit Urkunde und Medaillen'
+						className='rounded-md max-w-sm mx-auto'
+					/>
+				</div>
 
 				{/* Lemberger Kerweparty */}
 				<CardVertical
