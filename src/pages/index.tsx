@@ -5,67 +5,85 @@ import Turnen from '../../public/images/Gerätturnen.png';
 import Volleyball from '../../public/images/Volleyball.jpg';
 import VolleyballTVL from '../../public/images/Volleyball-TVL.jpg';
 import Kerwe from '../../public/images/Kerweplakat.jpg';
-import GemeinsamAnpacken from '../../public/images/Gemeinsam-anpacken.jpg';
+import EmiliaBecker from '../../public/images/Emilia-Becker.jpg';
 import HelferGesucht from '../../public/images/Helfer-gesucht.jpg';
 import Putzaktion from '../../public/images/Putzaktion-Geraeteraum.jpg';
 import PfalzCupSpiegel from '../../public/images/Pfalz-Cup-Medaillenspiegel.jpg';
 import GeraetturnenPfalzCup from '../../public/images/Geraetturnen-Pfalz-Cup.jpg';
 import SandraSchneider from '../../public/images/Sandra-Schneider.jpg';
 import CardVertical from '../components/CardVertical';
-import Image from 'next/image';
 
 export default function Home() {
 	return (
-		<div className='prose mx-auto'>
-			<h1 className='text-center mb-8'>Neuigkeiten</h1>
-			<div className='flex flex-col items-center justify-center gap-8'>
+		<div className='mx-auto w-full max-w-6xl'>
+			<h1 className='mb-8 text-center text-3xl font-bold tracking-tight md:text-4xl'>Neuigkeiten</h1>
+			<div className='grid grid-cols-1 items-start gap-8 xl:grid-cols-2'>
 				<CardVertical
-					title='Gemeinsam anpacken!'
+					featured
+					title='Emilia Becker deutschlandweit Top'
 					text={
 						<>
-							<p>Unser Außengelände soll fit für den Winter werden!</p>
-							<p className='font-bold'>10. Oktober · 8:00–12:00 Uhr</p>
 							<p>
-								Wir möchten das Außengelände des TVL vor dem Winter noch einmal gemeinsam
-								herrichten. Auf dem Plan stehen Hecken schneiden, Rasenkanten säubern, Unkraut
-								entfernen, aufräumen und verschönern.
+								Emilia Becker (TV Lemberg) gehört auf den Mittelstrecken zu den schnellsten
+								Nachwuchsläuferinnen in ganz Deutschland.
 							</p>
 							<p>
-								Wer Gartengeräte mitbringen kann, darf diese gerne mitbringen. Für Essen und
-								Getränke ist gesorgt.
+								Im Rahmen des IRT-Läufermeetings in Föhren gewann Emilia die Silbermedaille bei
+								den Rheinland-Pfalz-Meisterschaften der Jugend U16 im 5-km-Straßenlauf. Mit einer
+								persönlichen Bestzeit von 18:34 Minuten nimmt Emilia Becker derzeit den fünften
+								Platz in der nationalen W14-Bestenliste des Deutschen Leichtathletik-Verbandes
+								ein.
+							</p>
+							<p>
+								Deutschlandweit ist die junge Sportlerin auf der 2000-Meter-Strecke mit 6:36,13
+								Minuten, gelaufen Anfang September beim Flutlicht-Meeting in Trier, sogar die
+								schnellste Nachwuchsläuferin.
+							</p>
+							<p>
+								Auf Platz vier über 3000 Meter der DLV-W14-Bestenliste rangiert Emilia mit einer
+								Zeit von 10:35,60 Minuten, aufgestellt am 1. August in Sindelfingen.
+							</p>
+							<p>
+								Mit 2:19,33 Minuten im 800-Meter-Lauf und Rang elf im nationalen Vergleich gehört
+								Emilia Becker auch bei den zwei Stadionrunden zu den Top-Jugendläuferinnen.
+							</p>
+							<p>Der Turnverein gratuliert recht herzlich zu den großartigen Erfolgen in der Saison 2026.</p>
+							<p className='text-sm'>Foto: © Iris Hensel</p>
+						</>
+					}
+					image={EmiliaBecker}
+					imageAlt='Emilia Becker beim Lauf'
+				/>
+
+				<CardVertical
+					featured
+					title='Sandra Schneider zweifache Deutsche Meisterin'
+					image={SandraSchneider}
+					imageAlt='Sandra Schneider mit Urkunde und Medaillen'
+					text={
+						<>
+							<p>
+								Sandra Schneider ist Deutsche Meisterin in den LSW-Spezialsport-Disziplinen
+								Schleuderballwerfen und Steinstoß-Dreikampf.
+							</p>
+							<p>
+								Bei den internationalen Deutschen Meisterschaften am 27. September 2026 in Heuchelheim
+								war die 37-jährige Leichtathletin erstmals am Start und gewann den Steinstoß-Dreikampf
+								der Altersklasse W35 mit einer Gesamtweite von 22,11 Meter vor Sarah Hahn (TSV
+								Iggelheim), die 18,66 Meter erzielte. Der Wettkampf umfasste drei Würfe mit drei
+								verschieden schweren Gewichten (3&nbsp;kg – 5&nbsp;kg – 7,5&nbsp;kg). Die
+								Dreikampfwertung erfolgte durch Addition der besten Versuche pro Gerätegewicht.
+							</p>
+							<p>
+								Zwei Stunden später beim Schleuderballwerfen siegte abermals Sandra Schneider (TV
+								Lemberg) mit einem Wurf von 38 Meter im letzten Versuch, wobei alle vorherigen fünf
+								Würfe immer deutlich über 34 Meter lagen und ebenfalls für den Sieg gereicht hätten.
+								Die deutsche W35-Vizemeisterin Sarah Hahn (TSV Iggelheim) schleuderte den 1&nbsp;kg-Ball
+								auf 31,41 Meter.
 							</p>
 						</>
 					}
-					image={GemeinsamAnpacken}
 				/>
-
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2 className='text-center'>Sandra Schneider zweifache Deutsche Meisterin</h2>
-					<p>
-						Sandra Schneider ist Deutsche Meisterin in den LSW-Spezialsport-Disziplinen
-						Schleuderballwerfen und Steinstoß-Dreikampf.
-					</p>
-					<p>
-						Bei den internationalen Deutschen Meisterschaften am 27. September 2026 in Heuchelheim
-						war die 37-jährige Leichtathletin erstmals am Start und gewann den Steinstoß-Dreikampf
-						der Altersklasse W35 mit einer Gesamtweite von 22,11 Meter vor Sarah Hahn (TSV
-						Iggelheim), die 18,66 Meter erzielte. Der Wettkampf umfasste drei Würfe mit drei
-						verschieden schweren Gewichten (3&nbsp;kg – 5&nbsp;kg – 7,5&nbsp;kg). Die
-						Dreikampfwertung erfolgte durch Addition der besten Versuche pro Gerätegewicht.
-					</p>
-					<p>
-						Zwei Stunden später beim Schleuderballwerfen siegte abermals Sandra Schneider (TV
-						Lemberg) mit einem Wurf von 38 Meter im letzten Versuch, wobei alle vorherigen fünf
-						Würfe immer deutlich über 34 Meter lagen und ebenfalls für den Sieg gereicht hätten.
-						Die deutsche W35-Vizemeisterin Sarah Hahn (TSV Iggelheim) schleuderte den 1&nbsp;kg-Ball
-						auf 31,41 Meter.
-					</p>
-					<Image
-						src={SandraSchneider}
-						alt='Sandra Schneider mit Urkunde und Medaillen'
-						className='rounded-md max-w-sm mx-auto'
-					/>
-				</div>
 
 				{/* Lemberger Kerweparty */}
 				<CardVertical
@@ -136,143 +154,162 @@ export default function Home() {
 					image={PfalzCupSpiegel}
 				/>
 
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2 className='text-center'>Turnriegen erfolgreich beim Pfalz-Cup</h2>
-					<p>
-						Zwanzig junge Gerätturnerinnen und das Trainerteam Petra McPherson, Lena Dausmann,
-						Anna-Lena Resch und Jürgen Birner vertraten erfolgreich den Turnverein bei den
-						Landesbestenkämpfen 2026 und dem Pfalz-Cup des Pfälzischen Turnerbundes am 20.
-						September in der Zweibrücker Westpfalzhalle.
-					</p>
-					<p>
-						Die beiden TVL-Riegen der Jahrgänge 2018/19 erturnten den vierten und fünften Platz.
-						Die beiden Teams im Jahrgang 2014 und jünger belegten jeweils den dritten Platz. Dies
-						gelang auch den Gerätturnerinnen im jahrgangsoffenen Bereich:
-					</p>
-					<p className='font-bold mb-1'>
-						Landesbestenkämpfe Pflicht-Vierkampf (jahrgangsoffen)
-					</p>
-					<ol>
-						<li>SG Hatzenbühl-Edenkoben – 180,700 Punkte</li>
-						<li>TV Dürkheim 1860 – 174,700 Punkte</li>
-						<li>TV 1891 Lemberg – 167,550 Punkte</li>
-					</ol>
-					<p className='font-bold mb-1'>Pfalz-Cup Pflicht-Vierkampf (jahrgangsoffen)</p>
-					<ol>
-						<li>VT Zweibrücken 1861/97 – 200,000 Punkte</li>
-						<li>TSG Haßloch e.V. – 197,550 Punkte</li>
-						<li>TV 1891 Lemberg – 191,700 Punkte</li>
-					</ol>
-					<p>
-						Als Kampfrichterinnen waren Svenja Neef und Anna-Lena Resch für den Turnverein im
-						Einsatz.
-					</p>
-					<Image
-						src={GeraetturnenPfalzCup}
-						alt='Gerätturnerinnen des TV Lemberg beim Pfalz-Cup'
-						className='rounded-md'
-					/>
-				</div>
+				<CardVertical
+					featured
+					title='Turnriegen erfolgreich beim Pfalz-Cup'
+					image={GeraetturnenPfalzCup}
+					imageAlt='Gerätturnerinnen des TV Lemberg beim Pfalz-Cup'
+					text={
+						<>
+							<p>
+								Zwanzig junge Gerätturnerinnen und das Trainerteam Petra McPherson, Lena Dausmann,
+								Anna-Lena Resch und Jürgen Birner vertraten erfolgreich den Turnverein bei den
+								Landesbestenkämpfen 2026 und dem Pfalz-Cup des Pfälzischen Turnerbundes am 20.
+								September in der Zweibrücker Westpfalzhalle.
+							</p>
+							<p>
+								Die beiden TVL-Riegen der Jahrgänge 2018/19 erturnten den vierten und fünften Platz.
+								Die beiden Teams im Jahrgang 2014 und jünger belegten jeweils den dritten Platz. Dies
+								gelang auch den Gerätturnerinnen im jahrgangsoffenen Bereich:
+							</p>
+							<p className='font-bold'>Landesbestenkämpfe Pflicht-Vierkampf (jahrgangsoffen)</p>
+							<ol>
+								<li>SG Hatzenbühl-Edenkoben – 180,700 Punkte</li>
+								<li>TV Dürkheim 1860 – 174,700 Punkte</li>
+								<li>TV 1891 Lemberg – 167,550 Punkte</li>
+							</ol>
+							<p className='font-bold'>Pfalz-Cup Pflicht-Vierkampf (jahrgangsoffen)</p>
+							<ol>
+								<li>VT Zweibrücken 1861/97 – 200,000 Punkte</li>
+								<li>TSG Haßloch e.V. – 197,550 Punkte</li>
+								<li>TV 1891 Lemberg – 191,700 Punkte</li>
+							</ol>
+							<p>
+								Als Kampfrichterinnen waren Svenja Neef und Anna-Lena Resch für den Turnverein im
+								Einsatz.
+							</p>
+						</>
+					}
+				/>
 
 				{/* Volleyball */}
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2 className='text-center'>Volleyball-Einsteigerliga weiblich</h2>
-					<p>
-						Der Turnverein Lemberg führt weiterhin mit weißer Weste die Einsteigerliga des
-						Volleyball- Verbandes Pfalz an. Ungeschlagen und ohne Satzverlust steht das Frauenteam
-						nach dem siebten Spiel an der Tabellenspitze.
-					</p>
-					<p>
-						Der vergangene Doppelspieltag fand in Landau statt. Erster Gegner war der VC Hainfeld,
-						ein Verein mit 40jähriger Volleyballgeschichte und war in dieser Zeit schon häufig auf
-						den TV Lemberg getroffen, der dieses Mal als klarer 2:0-Sieger vom Spielfeld ging. „Im
-						ersten Satz spielten die Mädels wie aus einem Guss, mit sehr guten Aufschlägen konnte
-						der VC unter Druck gesetzt werden. Und wenn doch mal was zurückkam, dann wurden mit
-						guten Spielzügen der Punkt fast immer erzielt“, beschreibt Trainer Axel Klug den
-						Satzverlauf, der deutlich mit 25:05 Bällen für den TV Lemberg endete. Mit dem
-						Seitenwechsel hatte das Trainerduo, zudem Bernd Herrmann gehört, den Ersatzspielerinnen
-						zu mehr Spielpraxis verholfen. Die Wechsel rächten sich anfangs, da die eintrainierten
-						Abläufe nicht mehr stimmten. Zahlreiche individuelle Fehler luden die Gegnerinnen zum
-						Mitspielen und Punkten ein. Dennoch bestand zu keiner Zeit die Gefahr des Satzverlustes
-						und der TV Lemberg gewann mit 25:14 Bällen.
-					</p>
-					<p>
-						Im zweiten Spiel des Tages stand der TV Kirrweiler am Netz gegenüber. Trotz einer eher
-						mäßigen Leistung aufgrund von Trainingsrückständen durch Abistress und Krankheit konnten
-						die Volleyballerinnen des TV Lemberg beide Sätze mit jeweils 25:15 Bällen klar gewinnen.
-						Der nächste Spieltag findet am 01. März beim Tabellenzweiten, dem SC Mutterstadt statt.
-					</p>
-
-					<Image src={VolleyballTVL} alt='Volleyballmannschaft TVL' className='rounded-md' />
-				</div>
+				<CardVertical
+					featured
+					title='Volleyball-Einsteigerliga weiblich'
+					image={VolleyballTVL}
+					imageAlt='Volleyballmannschaft TVL'
+					text={
+						<>
+							<p>
+								Der Turnverein Lemberg führt weiterhin mit weißer Weste die Einsteigerliga des
+								Volleyball- Verbandes Pfalz an. Ungeschlagen und ohne Satzverlust steht das Frauenteam
+								nach dem siebten Spiel an der Tabellenspitze.
+							</p>
+							<p>
+								Der vergangene Doppelspieltag fand in Landau statt. Erster Gegner war der VC Hainfeld,
+								ein Verein mit 40jähriger Volleyballgeschichte und war in dieser Zeit schon häufig auf
+								den TV Lemberg getroffen, der dieses Mal als klarer 2:0-Sieger vom Spielfeld ging. „Im
+								ersten Satz spielten die Mädels wie aus einem Guss, mit sehr guten Aufschlägen konnte
+								der VC unter Druck gesetzt werden. Und wenn doch mal was zurückkam, dann wurden mit
+								guten Spielzügen der Punkt fast immer erzielt“, beschreibt Trainer Axel Klug den
+								Satzverlauf, der deutlich mit 25:05 Bällen für den TV Lemberg endete. Mit dem
+								Seitenwechsel hatte das Trainerduo, zudem Bernd Herrmann gehört, den Ersatzspielerinnen
+								zu mehr Spielpraxis verholfen. Die Wechsel rächten sich anfangs, da die eintrainierten
+								Abläufe nicht mehr stimmten. Zahlreiche individuelle Fehler luden die Gegnerinnen zum
+								Mitspielen und Punkten ein. Dennoch bestand zu keiner Zeit die Gefahr des Satzverlustes
+								und der TV Lemberg gewann mit 25:14 Bällen.
+							</p>
+							<p>
+								Im zweiten Spiel des Tages stand der TV Kirrweiler am Netz gegenüber. Trotz einer eher
+								mäßigen Leistung aufgrund von Trainingsrückständen durch Abistress und Krankheit konnten
+								die Volleyballerinnen des TV Lemberg beide Sätze mit jeweils 25:15 Bällen klar gewinnen.
+								Der nächste Spieltag findet am 01. März beim Tabellenzweiten, dem SC Mutterstadt statt.
+							</p>
+						</>
+					}
+				/>
 
 				{/* Volleyball */}
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2 className='text-center'>Volleyball - Erfolgreicher Neustart</h2>
-					<p>
-						Baggern, pritschen, schmettern, blocken - Beim TVL wird wieder aktiv Volleyball
-						gespielt. Seit Anfang Dezember 2025 findet eine Tradition ihre Fortsetzung. Was im
-						Oktober 1980 mit über dreißig Volleyball-Begeisterte und einem einfach auf circa 2,30m
-						Höhe gespannten Seil in unserer Turnhalle begann, dann zwischenzeitlich in den 90er
-						Jahren bis hin zum Aufstieg in die Verbandsliga führte, war 2024 kurzzeitig zu Ende
-						gegangen.
-					</p>
-					<p>
-						Elf junge Volleyballerinnen nahmen nach trainingsreichen Wochen einen neuen Anlauf und
-						spielen wieder aktiv in der Einsteigerliga des Volleyball-Verbandes Pfalz. Gleich am
-						ersten Spieltag, der in Turnierform in Edenkoben stattfand, konnten Elin Hardegger
-						(Trikotnummer 3), Merle Marie Herrmann (13), Soe Ochs (4), Ashley Hildebrand (10), Lea
-						Köhler (12), Alexia Hartmann (6), Jenna Neu (1), Mila Hingst (5) und Pamina Weber (9)
-						zwei deutliche Siege feiern. Mit 25:09 und 25:14 Bällen wurde der TV Kirrweiler
-						bezwungen. Wesentlich spannender verlief das Spiel gegen den stärkeren SC Mutterstadt,
-						doch am Ende stand auch hier ein Zweisatzsieg mit 25:19 und 25:19 Bällen zu Buche. Der
-						nächste Turniertag findet am 11. Januar 2026 in Ludwigshafen-Mundenheim statt, wo die
-						Gegnerinnen von der Heimmannschaft VTV Mundenheim, dem VBC Haßloch und dem ASV Landau
-						kommen. .
-					</p>
-					<Image src={Volleyball} alt='Volleyballmannschaft' className='rounded-md' />
-				</div>
+				<CardVertical
+					featured
+					title='Volleyball - Erfolgreicher Neustart'
+					image={Volleyball}
+					imageAlt='Volleyballmannschaft'
+					text={
+						<>
+							<p>
+								Baggern, pritschen, schmettern, blocken - Beim TVL wird wieder aktiv Volleyball
+								gespielt. Seit Anfang Dezember 2025 findet eine Tradition ihre Fortsetzung. Was im
+								Oktober 1980 mit über dreißig Volleyball-Begeisterte und einem einfach auf circa 2,30m
+								Höhe gespannten Seil in unserer Turnhalle begann, dann zwischenzeitlich in den 90er
+								Jahren bis hin zum Aufstieg in die Verbandsliga führte, war 2024 kurzzeitig zu Ende
+								gegangen.
+							</p>
+							<p>
+								Elf junge Volleyballerinnen nahmen nach trainingsreichen Wochen einen neuen Anlauf und
+								spielen wieder aktiv in der Einsteigerliga des Volleyball-Verbandes Pfalz. Gleich am
+								ersten Spieltag, der in Turnierform in Edenkoben stattfand, konnten Elin Hardegger
+								(Trikotnummer 3), Merle Marie Herrmann (13), Soe Ochs (4), Ashley Hildebrand (10), Lea
+								Köhler (12), Alexia Hartmann (6), Jenna Neu (1), Mila Hingst (5) und Pamina Weber (9)
+								zwei deutliche Siege feiern. Mit 25:09 und 25:14 Bällen wurde der TV Kirrweiler
+								bezwungen. Wesentlich spannender verlief das Spiel gegen den stärkeren SC Mutterstadt,
+								doch am Ende stand auch hier ein Zweisatzsieg mit 25:19 und 25:19 Bällen zu Buche. Der
+								nächste Turniertag findet am 11. Januar 2026 in Ludwigshafen-Mundenheim statt, wo die
+								Gegnerinnen von der Heimmannschaft VTV Mundenheim, dem VBC Haßloch und dem ASV Landau
+								kommen.
+							</p>
+						</>
+					}
+				/>
 
 				{/* Rheinland-Pfalzmeisterschaften */}
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2>Vier Titel bei den Rheinland-Pfalzmeisterschaften</h2>
-					<p className='text-justify'>
-						Die Leichtathletik-Saison 2024 geht in die Endphase. Von rund 50 regionalen und
-						überregionalen Wettkämpfen kamen unsere Sportler mit zahlreichen guten Platzierungen und
-						Podestplätzen zurück. Ein Highlight bildeten am 10.11.2024 in Laubach/Hunsrück die
-						Rheinland- Pfalzmeisterschaften im Crosslauf, wo gleich vier Leichtathleten eine
-						Goldmedaille in Empfang nahmen. Die 12jährige Emilia Becker wurde in 5:39 Minuten
-						erstmals Rheinland-Pfalzmeisterin im Crosslauf. Nach 1540 Metern hatte Emilia zehn
-						Sekunden Vorsprung auf die W12-Zweitplatzierte und ließ zudem 20 Mädchen der
-						Altersklasse U14 hinter sich. Mit einer Zeit von 16:01 Minuten ist Paula Franz neue
-						Landesmeisterin der weiblichen Jugend U20. Rheinland-Pfalzmeister auf der
-						9050-Meter-Langdistanz wurde Alexander Köhler. Von Beginn an setzte sich der 27-Jährige
-						an die Spitze des Läuferfeldes. Nur in der ersten von fünf Runden konnte Verfolger
-						Martin Müller (LG Meulenwald Föhren) mithalten und gratulierte Alexander für den
-						Titelgewinn nach 32:11 Minuten im Ziel. Den vierten Titel bei den
-						Rheinland-Pfalzmeisterschaften für den TV Lemberg steuerte Susanne Meyer bei, die in
-						38:14 Minuten die Frauenwertung gewann. Drei Bronzemedaillen von Ole Schöndorf (Jugend
-						M15), Sophie Meyer (Jugend W14) und die U16-Mannschaft in der Besetzung Fredrik Arnold,
-						David Bauer und Ole Schöndorf komplettierten die Medaillensammlung.
-					</p>
-					<Image src={Pfalzmeister} alt='Pfalzmeister Läufer' className='rounded-md ' />
-				</div>
-				<div className='card bg-base-100 shadow-xl p-8'>
-					<h2>Pfalzmeister mit großem Vorsprung</h2>
-					<p className='text-justify'>
-						Auf einen goldenen Herbst blicken die Gerätturnerinnen. Bei den Pfalz-Meisterschaften am
-						29.09.2024 in Bad Dürkheim erturnten die beiden TVL-Teams zwei Medaillensätze.
-						Mannschaftsgold ging an die Turnerinnen der{' '}
-						<span className='whitespace-nowrap'>AK-Stufen 7-10</span>. Nach ihrem sehr guten Auswahl
-						Pflicht- Vierkampf mit 164,10 Punkten hatten Charlotte Adler, Maëlle Burkhart, Katharina
-						Nussbaum, Ksenya Varban und Marli Goldtooth über acht Punkte Vorsprung auf den
-						Zweitplatzierten, den TV Erlenbach. Im Auswahl Pflicht-Vierkampf AK7 erreichten die
-						TVL-Turnerinnen Mila Bartonneck, Michele Bender, Elsa Engermann, Karter Goss, Za’Naiya
-						Hines, Emma Scheidel und Emma Wafzig mit 143,50 Punkten den dritten Platz, hinter der
-						TSG Haßloch und dem TV Wörth.
-					</p>
-					<Image src={Turnen} alt='Geräteturnerinnen' className='rounded-md' />
-				</div>
+				<CardVertical
+					featured
+					title='Vier Titel bei den Rheinland-Pfalzmeisterschaften'
+					image={Pfalzmeister}
+					imageAlt='Pfalzmeister Läufer'
+					text={
+						<p>
+							Die Leichtathletik-Saison 2024 geht in die Endphase. Von rund 50 regionalen und
+							überregionalen Wettkämpfen kamen unsere Sportler mit zahlreichen guten Platzierungen und
+							Podestplätzen zurück. Ein Highlight bildeten am 10.11.2024 in Laubach/Hunsrück die
+							Rheinland- Pfalzmeisterschaften im Crosslauf, wo gleich vier Leichtathleten eine
+							Goldmedaille in Empfang nahmen. Die 12jährige Emilia Becker wurde in 5:39 Minuten
+							erstmals Rheinland-Pfalzmeisterin im Crosslauf. Nach 1540 Metern hatte Emilia zehn
+							Sekunden Vorsprung auf die W12-Zweitplatzierte und ließ zudem 20 Mädchen der
+							Altersklasse U14 hinter sich. Mit einer Zeit von 16:01 Minuten ist Paula Franz neue
+							Landesmeisterin der weiblichen Jugend U20. Rheinland-Pfalzmeister auf der
+							9050-Meter-Langdistanz wurde Alexander Köhler. Von Beginn an setzte sich der 27-Jährige
+							an die Spitze des Läuferfeldes. Nur in der ersten von fünf Runden konnte Verfolger
+							Martin Müller (LG Meulenwald Föhren) mithalten und gratulierte Alexander für den
+							Titelgewinn nach 32:11 Minuten im Ziel. Den vierten Titel bei den
+							Rheinland-Pfalzmeisterschaften für den TV Lemberg steuerte Susanne Meyer bei, die in
+							38:14 Minuten die Frauenwertung gewann. Drei Bronzemedaillen von Ole Schöndorf (Jugend
+							M15), Sophie Meyer (Jugend W14) und die U16-Mannschaft in der Besetzung Fredrik Arnold,
+							David Bauer und Ole Schöndorf komplettierten die Medaillensammlung.
+						</p>
+					}
+				/>
+				<CardVertical
+					featured
+					title='Pfalzmeister mit großem Vorsprung'
+					image={Turnen}
+					imageAlt='Geräteturnerinnen'
+					text={
+						<p>
+							Auf einen goldenen Herbst blicken die Gerätturnerinnen. Bei den Pfalz-Meisterschaften am
+							29.09.2024 in Bad Dürkheim erturnten die beiden TVL-Teams zwei Medaillensätze.
+							Mannschaftsgold ging an die Turnerinnen der{' '}
+							<span className='whitespace-nowrap'>AK-Stufen 7-10</span>. Nach ihrem sehr guten Auswahl
+							Pflicht- Vierkampf mit 164,10 Punkten hatten Charlotte Adler, Maëlle Burkhart, Katharina
+							Nussbaum, Ksenya Varban und Marli Goldtooth über acht Punkte Vorsprung auf den
+							Zweitplatzierten, den TV Erlenbach. Im Auswahl Pflicht-Vierkampf AK7 erreichten die
+							TVL-Turnerinnen Mila Bartonneck, Michele Bender, Elsa Engermann, Karter Goss, Za’Naiya
+							Hines, Emma Scheidel und Emma Wafzig mit 143,50 Punkten den dritten Platz, hinter der
+							TSG Haßloch und dem TV Wörth.
+						</p>
+					}
+				/>
 
 				{/* <CardVertical
 					title='Zeltlager 2024'
@@ -358,8 +395,8 @@ export default function Home() {
 				/>
 			</div>
 
-			<div className='my-8 text-center'>
-				<h2 className='text-2xl'>Facebook</h2>
+			<div className='my-10 text-center'>
+				<h2 className='mb-4 text-2xl font-bold'>Facebook</h2>
 				<iframe
 					src='https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ftv1891lemberg&width=325&height=400&small_header=false&adapt_container_width=true&&appId=1078104429767809'
 					allowFullScreen={true}

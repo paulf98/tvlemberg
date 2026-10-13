@@ -12,6 +12,29 @@ body {
 	color: white;
 }
 
+.image-lightbox {
+	border: 0;
+	padding: 0;
+	background: transparent;
+	max-width: none;
+	max-height: none;
+}
+
+.image-lightbox[open] {
+	position: fixed;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100vw;
+	height: 100vh;
+	margin: 0;
+}
+
+.image-lightbox::backdrop {
+	background: rgba(2, 20, 49, 0.82);
+}
+
 /* Custom animations for mobile sidebar */
 @keyframes fade-in {
 	from {
