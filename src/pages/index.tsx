@@ -4,10 +4,9 @@ import Pfalzmeister from '../../public/images/pfalzmeister.png';
 import Turnen from '../../public/images/Gerätturnen.png';
 import Volleyball from '../../public/images/Volleyball.jpg';
 import VolleyballTVL from '../../public/images/Volleyball-TVL.jpg';
-import Kerwe from '../../public/images/Kerweplakat.jpg';
+import VolleyballKreisklasse from '../../public/images/Volleyball-Kreisklasse.jpg';
 import EmiliaBecker from '../../public/images/Emilia-Becker.jpg';
 import HelferGesucht from '../../public/images/Helfer-gesucht.jpg';
-import Putzaktion from '../../public/images/Putzaktion-Geraeteraum.jpg';
 import PfalzCupSpiegel from '../../public/images/Pfalz-Cup-Medaillenspiegel.jpg';
 import GeraetturnenPfalzCup from '../../public/images/Geraetturnen-Pfalz-Cup.jpg';
 import SandraSchneider from '../../public/images/Sandra-Schneider.jpg';
@@ -18,6 +17,55 @@ export default function Home() {
 		<div className='mx-auto w-full max-w-6xl'>
 			<h1 className='mb-8 text-center text-3xl font-bold tracking-tight md:text-4xl'>Neuigkeiten</h1>
 			<div className='grid grid-cols-1 items-start gap-8 xl:grid-cols-2'>
+				<CardVertical
+					featured
+					title='Volleyballerinnen starten gut in der Kreisklasse'
+					image={VolleyballKreisklasse}
+					imageAlt='Volleyballmannschaft des TV Lemberg mit Spielstand 7:25'
+					text={
+						<>
+							<p>
+								Mit einem sehr souveränen Sieg kehrten die TVL-Mädels vom dritten Spieltag der
+								Kreisklasse West aus Ludwigshafen zurück. Spielerisch und technisch waren die
+								Lemberger Volleyballerinnen über die gesamte Spielzeit klar das bessere Team, was
+								sich im Ergebnis deutlich widerspiegelte. Konsequent wurde die Marschroute der
+								Trainer Axel Klug und Bernd Herrmann umgesetzt, die sehr zufrieden mit der
+								Vorstellung der Mädels waren.
+							</p>
+							<p>
+								Den ersten Sieg in der neuen Spielklasse feierte das junge Volleyballteam bereits
+								zwei Wochen zuvor in Birkenheide. Die ersten beiden Sätze dominierten die
+								TVL-Mädels nach Belieben. Druckvolle Aufschläge, gute Annahmen und variables Spiel
+								stellten den Gegnerinnen vor eine unlösbare Aufgabe. Mit dem dritten Satz kam
+								jedoch die Wende. Aufschläge wurden verschlagen, die Annahme passte nicht mehr und
+								die Gastgeberinnen steigerten sich enorm. Das TVL-Team wurde immer unsicherer und
+								verlor vollkommen den Faden. Auch den vierten Satz gewann der TV Birkenheide. So
+								ging es in den Tiebreak-Satz, der zum Nervenkrimi wurde. Langsam konnte sich der
+								TV Lemberg wieder steigern und größeren Druck aufbauen. Doch leichte Fehler
+								hielten die Gegnerinnen immer wieder im Spiel. Letztlich gelang den
+								TVL-Spielerinnen doch noch der verdiente Sieg.
+							</p>
+							<p>
+								VBC Ludwigshafen – TV Lemberg 0:3 (10:25; 11:25; 07:25)
+								<br />
+								TSV Birkenheide – TV Lemberg 2:3 (7:25; 14:25; 25:20; 25:17; 10:15)
+							</p>
+							<p>
+								Der Turnverein gratuliert recht herzlich für den erfolgreichen Start in der
+								Kreisklasse. Weiter geht es beim ersten Heimspiel am 13. Dezember in der
+								Freizeithalle, wo die Volleyballspielerinnen auf zahlreiche Zuschauer und große
+								Unterstützung hoffen.
+							</p>
+							<p className='text-sm'>
+								Das TVL-Team von links: Neziri Rumesa, Mia Leiser, Merle Herrmann, Alexia Hartmann,
+								Silin Abusaeed, Pamina Weber, Lea Köhler, Soe Ochs, Ashley Hildebrand
+								<br />
+								Foto: TVL-Archiv
+							</p>
+						</>
+					}
+				/>
+
 				<CardVertical
 					featured
 					title='Emilia Becker deutschlandweit Top'
@@ -85,24 +133,6 @@ export default function Home() {
 					}
 				/>
 
-				{/* Lemberger Kerweparty */}
-				<CardVertical
-					title='Lemberger Kerweparty'
-					text={
-						<>
-							<p className='font-bold'>Samstag, 24. Oktober 2026 · Freizeithalle Lemberg</p>
-							<p>Einlass ab 19:30 Uhr · Eintritt 6 €</p>
-							<p>
-								Ab 20 Uhr spielt 4Owl (Julian Eulberg &amp; Selina Sophie Verling), danach legt
-								DJ Booze auf. SV Lemberg und TV Lemberg laden herzlich ein.
-							</p>
-						</>
-					}
-					image={Kerwe}
-					link='https://kerwe.lemberg-pfalz.info/'
-					linkText='Zur Kerwe-Homepage'
-				/>
-
 				<CardVertical
 					title='Helfer*in gesucht'
 					text={
@@ -118,29 +148,6 @@ export default function Home() {
 						</>
 					}
 					image={HelferGesucht}
-				/>
-
-				<CardVertical
-					title='Putzaktion Geräteraum'
-					text={
-						<>
-							<p>
-								Unser Geräteraum braucht eine gründliche Reinigung und Ordnung. Deshalb möchten
-								wir gemeinsam aufräumen, ausmisten und alles wieder auf Vordermann bringen.
-							</p>
-							<p>
-								<span className='font-bold'>Freitag, 6. November ab 19:30 Uhr</span> räumen wir
-								den Geräteraum aus, weiter geht es am{' '}
-								<span className='font-bold'>Samstag, 7. November um 14 Uhr</span>.
-							</p>
-							<p>
-								Neben dem Putzen soll das gemeinsame Miteinander nicht zu kurz kommen – wir
-								möchten den Nachmittag in geselliger Runde verbringen und Pizza bestellen.
-							</p>
-							<p>Bitte gebt die Info auch an eure Gruppen bzw. Mitglieder weiter.</p>
-						</>
-					}
-					image={Putzaktion}
 				/>
 
 				<CardVertical
