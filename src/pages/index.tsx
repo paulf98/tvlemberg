@@ -10,6 +10,13 @@ import HelferGesucht from '../../public/images/Helfer-gesucht.jpg';
 import PfalzCupSpiegel from '../../public/images/Pfalz-Cup-Medaillenspiegel.jpg';
 import GeraetturnenPfalzCup from '../../public/images/Geraetturnen-Pfalz-Cup.jpg';
 import SandraSchneider from '../../public/images/Sandra-Schneider.jpg';
+import Landstuhl1 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-1.jpg';
+import Landstuhl2 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-2.jpg';
+import Landstuhl3 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-3.jpg';
+import Landstuhl4 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-4.jpg';
+import Landstuhl5 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-5.jpg';
+import Landstuhl6 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-6.jpg';
+import Landstuhl7 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-7.jpg';
 import CardVertical from '../components/CardVertical';
 
 export default function Home() {
@@ -17,6 +24,75 @@ export default function Home() {
 		<div className='mx-auto w-full max-w-6xl'>
 			<h1 className='mb-8 text-center text-3xl font-bold tracking-tight md:text-4xl'>Neuigkeiten</h1>
 			<div className='grid grid-cols-1 items-start gap-8 xl:grid-cols-2'>
+				<CardVertical
+					featured
+					title='Drei Gesamtsiege für den TV Lemberg beim Weihnachtsmarktlauf in Landstuhl'
+					image={Landstuhl1}
+					imageAlt='Läufer des TV Lemberg mit Startnummer 1130 an der Spitze des Hauptlaufs'
+					gallery={[
+						{ image: Landstuhl2, alt: 'Zwei Läufer des TV Lemberg im Hauptlauf' },
+						{ image: Landstuhl3, alt: 'Läufer des TV Lemberg mit Startnummer 1129' },
+						{ image: Landstuhl4, alt: 'Läufer des TV Lemberg mit Startnummer 1126 zeigt den Daumen nach oben' },
+						{ image: Landstuhl5, alt: 'Siegerin des Frauenwettbewerbs auf dem Siegerpodest mit Urkunde' },
+						{ image: Landstuhl6, alt: 'Läuferin des TV Lemberg mit Kinderwagen auf der Strecke' },
+						{ image: Landstuhl7, alt: 'Läuferin des TV Lemberg mit Urkunde' },
+					]}
+					text={
+						<>
+							<p>
+								Am ersten Adventssonntag, dem 29. November 2026, fand der 36. Weihnachtsmarktlauf in
+								Landstuhl statt. Insgesamt erreichten 446 Läuferinnen und Läufer im Haupt- und
+								Schülerlauf das Ziel in der Innenstadt. Der TVL war mit 16 Athletinnen und Athleten
+								vertreten und konnte drei Gesamtsiege, fünf Altersklassensiege sowie einen zweiten
+								Platz als Team in der Leistungswertung erzielen.
+							</p>
+							<h3>Doppelsieg im Hauptlauf</h3>
+							<p>
+								Über die 7,2&nbsp;km lange Strecke sicherte sich Alexander Köhler in einer Zeit von
+								22:44 Minuten mit über einer Minute Vorsprung seinen dritten Gesamtsieg in Folge.
+								Gegenüber dem Vorjahr verbesserte Alexander seine Laufzeit um rund neun Sekunden.
+							</p>
+							<p>
+								Für unseren zweiten Gesamtsieg im Hauptlauf sorgte die erst 14-jährige Emilia
+								Becker. In einer Zeit von 28:04 Minuten setzte sie sich mit 43 Sekunden Vorsprung
+								gegen die gesamte Frauenkonkurrenz durch und belegte im Gesamtklassement aller 332
+								Teilnehmenden den 28. Platz.
+							</p>
+							<p>
+								Auch unsere weiteren Athletinnen und Athleten erzielten gute Ergebnisse. Jens Becker
+								erreichte in 25:15 Minuten den siebten Gesamtplatz und gewann die Altersklasse M45.
+								Nils Raab belegte in 27:29 Minuten den 20. Platz bei den Männern. Verena Becker
+								erreichte in 32:12 Minuten den neunten Platz bei den Frauen und belegte den dritten
+								Platz in der Altersklasse W40.
+							</p>
+							<p>
+								In der Leistungswertung, in die jeweils die zehn schnellsten Läuferinnen und Läufer
+								eines Vereins eingingen, konnten wir uns den zweiten Platz sichern. Zu diesem
+								Mannschaftserfolg trugen Alexander Köhler, Jens Becker, Nils Raab, Emilia Becker,
+								Verena Becker, Steffen Bergner, Volker Ringelsbacher, Aline Köhler, Paulina Bergner
+								und Madeleine Bergner bei.
+							</p>
+							<h3>Gesamtsieg und weitere Podestplätze im Schülerlauf</h3>
+							<p>
+								Auch im Schülerlauf über 1.300&nbsp;m war der TV Lemberg mit sechs
+								Nachwuchsathletinnen und -athleten vertreten. Im Teilnehmerfeld von 114 Schülerinnen
+								und Schülern setzte sich Moritz Becker in 4:43 Minuten durch und sicherte sich neben
+								dem Gesamtsieg auch den Sieg in der Altersklasse U14.
+							</p>
+							<p>
+								Adrian Papert erreichte in 4:54 Minuten einen hervorragenden dritten Gesamtplatz und
+								gewann die Altersklasse U12. Damit stellten wir zwei der drei Erstplatzierten im
+								Schülerlauf.
+							</p>
+							<p>
+								Aurelia Papert belegte in 7:11 Minuten den dritten Platz in der Altersklasse U8.
+								Sebastian Moosmann (6:21 Minuten), Katharina Becker (6:57 Minuten) und Maya
+								Michailowski (7:48 Minuten) komplettierten unser Mannschaftsergebnis im Schülerlauf.
+							</p>
+						</>
+					}
+				/>
+
 				<CardVertical
 					featured
 					title='Volleyballerinnen starten gut in der Kreisklasse'
