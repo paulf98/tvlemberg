@@ -17,6 +17,7 @@ import Landstuhl4 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-4.jpg'
 import Landstuhl5 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-5.jpg';
 import Landstuhl6 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-6.jpg';
 import Landstuhl7 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-7.jpg';
+import VolleyballHeimspieltag from '../../public/images/Volleyball-Heimspieltag.jpg';
 import CardVertical from '../components/CardVertical';
 
 export default function Home() {
@@ -24,6 +25,56 @@ export default function Home() {
 		<div className='mx-auto w-full max-w-6xl'>
 			<h1 className='mb-8 text-center text-3xl font-bold tracking-tight md:text-4xl'>Neuigkeiten</h1>
 			<div className='grid grid-cols-1 items-start gap-8 xl:grid-cols-2'>
+				<CardVertical
+					featured
+					title='Volleyballerinnen jetzt auf Relegationsplatz'
+					image={VolleyballHeimspieltag}
+					imageAlt='Volleyballmannschaft des TV Lemberg mit Trainern und Spielstand 16:25'
+					text={
+						<>
+							<p>
+								Mit zwei deutlichen Siegen feierten die TVL-Mädels um die Trainer Axel Klug und
+								Bernd Herrmann einen sehr erfolgreichen Heimspieltag in der Freizeithalle.
+							</p>
+							<p>
+								TV Lemberg – VTV Mundenheim II 3:0 (25:01; 25:02; 25:06)
+								<br />
+								TV Lemberg – TV Rodenbach V 3:1 (24:26; 25:08; 25:04; 25:16)
+							</p>
+							<p>
+								Die Story des ersten Spiels ist schnell erzählt. Mit sehr guten druckvollen
+								Aufschlägen hatten die Gegner enorme Probleme und diesen nichts entgegenzusetzen.
+								So gewann der TVL gegen den VTV Mundenheim deutlich mit 3:0 Sätzen und 75:09
+								Bällen.
+							</p>
+							<p>
+								Die Vorbereitung auf das erwartet schwere Spiel gegen den TV Rodenbach gestaltete
+								sich schwierig, da man sich nicht optimal einspielen konnte. Im ersten Satz war es
+								ein zähes Ringen um jeden Punkt, das Spiel sehr offen. Eigentlich lag das TVL-Team
+								immer vorne, am Ende wurde es aber wieder eng, der Satz ging in die Verlängerung und
+								letztlich an den TV Rodenbach.
+							</p>
+							<p>
+								Ab dem zweiten Satz wurden unsere Mädels immer besser. Viel mehr Bewegung auf dem
+								Spielfeld und besseres Annahmeverhalten zogen dem Gegner den Stecker. Fast alle
+								längeren Ballwechsel gingen nun an unser Team und somit gewannen die Mädels die
+								Sätze zwei, drei und vier hochverdient mit einer sehr guten Teamleistung. Der TV
+								Lemberg konnte sich durch die zwei Siege auf den zweiten Tabellenplatz der
+								Kreisklasse verbessern.
+							</p>
+							<p>
+								Vielen Dank an das zahlreiche Publikum, das unsere Volleyballmannschaft lautstark
+								unterstützte, und den Mamas für die großartige Bewirtung.
+							</p>
+							<p className='text-sm'>
+								Das TVL-Team von links: Trainer Axel Klug, Zoe Röser, Merle Herrmann, Soe Ochs,
+								Pamina Weber, Alexia Hartmann, Mia Leiser, Rumesa Neziri, Silin Abusaeed, Trainer
+								Bernd Herrmann
+							</p>
+						</>
+					}
+				/>
+
 				<CardVertical
 					featured
 					title='Drei Gesamtsiege für den TV Lemberg beim Weihnachtsmarktlauf in Landstuhl'
