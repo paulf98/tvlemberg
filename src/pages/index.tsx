@@ -18,6 +18,12 @@ import Landstuhl5 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-5.jpg'
 import Landstuhl6 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-6.jpg';
 import Landstuhl7 from '../../public/images/Weihnachtsmarktlauf-Landstuhl-7.jpg';
 import VolleyballHeimspieltag from '../../public/images/Volleyball-Heimspieltag.jpg';
+import Luxemburg1 from '../../public/images/Hallenmeeting-Luxemburg-1.jpg';
+import Luxemburg2 from '../../public/images/Hallenmeeting-Luxemburg-2.jpg';
+import Luxemburg3 from '../../public/images/Hallenmeeting-Luxemburg-3.jpg';
+import Luxemburg4 from '../../public/images/Hallenmeeting-Luxemburg-4.jpg';
+import Luxemburg5 from '../../public/images/Hallenmeeting-Luxemburg-5.jpg';
+import Luxemburg6 from '../../public/images/Hallenmeeting-Luxemburg-6.jpg';
 import CardVertical from '../components/CardVertical';
 
 export default function Home() {
@@ -25,6 +31,95 @@ export default function Home() {
 		<div className='mx-auto w-full max-w-6xl'>
 			<h1 className='mb-8 text-center text-3xl font-bold tracking-tight md:text-4xl'>Neuigkeiten</h1>
 			<div className='grid grid-cols-1 items-start gap-8 xl:grid-cols-2'>
+				<CardVertical
+					featured
+					title='Erfolgreicher Hallenauftakt in Luxemburg – Zwei Siege und Qualifikation für die Deutschen Jugend-Hallenmeisterschaften'
+					image={Luxemburg1}
+					imageAlt='Arthur Hildebrandt mit Startnummer 9728 beim Anlauf zum Hochsprung'
+					gallery={[
+						{ image: Luxemburg2, alt: 'Arthur Hildebrandt im Gespräch in der Coaching Zone' },
+						{ image: Luxemburg3, alt: 'Arthur Hildebrandt überquert die Hochsprunglatte' },
+						{ image: Luxemburg4, alt: 'Anzeigetafel: Hildebrandt Arthur, 9728 TV Lemberg, Höhe 1.95' },
+						{ image: Luxemburg5, alt: 'Emilia Becker mit Startnummer 9727 an der Spitze des 1.000-m-Laufs' },
+						{ image: Luxemburg6, alt: 'Emilia Becker führt das Feld in der Kurve an' },
+					]}
+					text={
+						<>
+							<p>
+								Am dritten Advent, dem 13. Dezember 2026, war der TV Lemberg mit unseren beiden
+								Nachwuchsathleten Arthur Hildebrandt und Emilia Becker beim internationalen
+								Hallenmeeting „Regio 1“ in der Coque in Luxemburg vertreten. Bei der vom
+								luxemburgischen Leichtathletikverband ausgerichteten Veranstaltung konnten sich beide
+								gegen die internationale Konkurrenz durchsetzen. Mit zwei Siegen, einer neuen
+								persönlichen Hallenbestleistung und zwei erfüllten Qualifikationsnormen für die
+								anstehenden Meisterschaften gelang uns ein erfolgreicher Auftakt in die Hallensaison
+								2026/2027.
+							</p>
+							<h3>Arthur Hildebrandt steigert persönliche Hallenbestleistung auf 1,95&nbsp;m</h3>
+							<p>
+								Einen erfolgreichen Wettkampf absolvierte Arthur Hildebrandt im Hochsprung. Der
+								17-jährige Nachwuchsathlet stieg bei einer Höhe von 1,80&nbsp;m in den Wettbewerb ein
+								und übersprang sowohl diese Höhe als auch die anschließenden 1,85&nbsp;m und
+								1,90&nbsp;m jeweils im ersten Versuch.
+							</p>
+							<p>
+								Bei 1,95&nbsp;m benötigte Arthur drei Versuche, ehe er die Latte erfolgreich überquerte
+								und damit eine neue persönliche Hallenbestleistung aufstellte. Bereits zu Beginn der
+								Hallensaison näherte er sich damit bis auf drei Zentimeter seiner im Freien erzielten
+								persönlichen Bestleistung von 1,98&nbsp;m. Anschließend versuchte sich Arthur an der
+								Zwei-Meter-Marke, die er an diesem Tag jedoch noch nicht überwinden konnte.
+							</p>
+							<p>
+								Mit seiner Leistung von 1,95&nbsp;m gewann Arthur nicht nur die Wertung der männlichen
+								Jugend U18, sondern auch den gesamten altersklassenübergreifenden Hochsprungwettbewerb.
+							</p>
+							<p>
+								Von besonderer Bedeutung ist die erzielte Höhe mit Blick auf die bevorstehenden
+								Meisterschaften im kommenden Jahr. Mit 1,95&nbsp;m erfüllte Arthur sowohl die
+								Qualifikationsnorm für die Süddeutschen Hallenmeisterschaften der Männer, die am 6. und
+								7. Februar 2027 im Sindelfinger Glaspalast stattfinden, als auch die Norm für die
+								Deutschen Jugend-Hallenmeisterschaften U20 vom 26. bis 28. Februar 2027 in Halle
+								(Saale).
+							</p>
+							<p>
+								Damit hat Arthur bereits vor seinem altersklassenbedingten Wechsel in die U20 die
+								erforderlichen Mindestleistungen für beide Meisterschaften erzielt und kann seine
+								weitere Vorbereitung gezielt auf diese beiden Saisonhöhepunkte ausrichten.
+							</p>
+							<h3>Emilia Becker gewinnt bei ihrem Debüt über 1.000&nbsp;m</h3>
+							<p>
+								Auch Emilia Becker gelang ein erfolgreicher Einstieg in die Hallensaison. Die
+								14-jährige Mittelstreckenläuferin absolvierte in Luxemburg ihren ersten Wettkampf über
+								die 1.000-m-Distanz. Insgesamt gingen in der weiblichen Jugend U16 16 Läuferinnen in
+								zwei Zeitläufen an den Start.
+							</p>
+							<p>
+								In einem bis zum Schluss spannenden Rennen stellte Emilia neben ihrer läuferischen
+								Leistungsfähigkeit auch ihr taktisches Geschick unter Beweis. Als die ein Jahr ältere
+								Luxemburgerin Vivienne Jones in der letzten Runde einen Angriff startete, konnte Emilia
+								diesen erfolgreich kontern und sich im weiteren Rennverlauf erneut durchsetzen.
+							</p>
+							<p>
+								Nach 3:03,94&nbsp;min überquerte Emilia mit einem Vorsprung von 29
+								Hundertstelsekunden als Erste die Ziellinie. Damit sicherte sie sich bei ihrem Debüt
+								über diese Distanz sowohl den Sieg in ihrem Zeitlauf als auch den Gesamtsieg in der
+								weiblichen Jugend U16.
+							</p>
+							<h3>Vielversprechender Auftakt in die Hallensaison</h3>
+							<p>
+								Mit zwei Siegen aus zwei Starts können wir auf einen erfolgreichen Wettkampftag in
+								Luxemburg zurückblicken. Während Arthur mit seiner neuen Hallenbestleistung bereits die
+								Qualifikationsnormen für zwei überregionale Meisterschaften erfüllte, konnte Emilia bei
+								ihrem Debüt über 1.000&nbsp;m sowohl läuferisch als auch taktisch überzeugen.
+							</p>
+							<p>
+								Die gezeigten Leistungen stimmen uns zuversichtlich für den weiteren Verlauf der
+								Hallensaison und die anstehenden Meisterschaften im neuen Jahr.
+							</p>
+						</>
+					}
+				/>
+
 				<CardVertical
 					featured
 					title='Volleyballerinnen jetzt auf Relegationsplatz'
